@@ -1,0 +1,95 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Tahoma,sans-serif;
+    }
+    
+    body{
+    background:linear-gradient(135deg,#fff8f8,#ffecec);
+    overflow:hidden;
+    }
+    
+    .start-screen{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    }
+    
+    .start-screen h1{
+    font-size:40px;
+    margin-bottom:25px;
+    color:#a397e6;
+    }
+    
+    .start-screen button{
+    padding:15px 40px;
+    border:none;
+    border-radius:50px;
+    background:#a5c7f0;
+    color:white;
+    font-size:22px;
+    cursor:pointer;
+    transition:.3s;
+    }
+    
+    .start-screen button:hover{
+    transform:scale(1.05);
+    }
+    
+    .gallery{
+    display:none;
+    height:100vh;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    padding:20px;
+    }
+    
+    .slide{
+    display:none;
+    text-align:center;
+    animation:fade 1s;
+    }
+    
+    .slide img{
+    width:320px;
+    max-width:90%;
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,.25);
+    margin-bottom:20px;
+    }
+    
+    .slide p{
+    font-size:24px;
+    line-height:2;
+    color:#444;
+    max-width:800px;
+    }
+    
+    .active{
+    display:block;
+    }
+    
+    .buttons{
+    margin-top:30px;
+    }
+    
+    .buttons button{
+    padding:12px 30px;
+    margin:10px;
+    border:none;
+    border-radius:30px;
+    background:#2852fa;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    }
+    
+    @keyframes fade{
+    from{opacity:0;transform:translateY(25px);}
+    to{opacity:1;transform:translateY(0);}
+    }
